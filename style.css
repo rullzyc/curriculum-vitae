@@ -243,3 +243,60 @@ body {
     color: var(--text-light);
     font-size: 0.9rem;
 }
+
+@media (max-width: 480px) {
+    .cv-header h1 {
+        font-size: 1.75rem;
+    }
+    .job-title {
+        font-size: 1rem;
+    }
+    .contact-info {
+        flex-direction: column;
+        gap: 0.5rem;
+        font-size: 0.8rem;
+    }
+    .cv-content {
+        padding: 1rem;
+    }
+    .section-title {
+        font-size: 1.1rem;
+        padding-left: 0.75rem;
+    }
+    .skill-tags {
+        gap: 0.4rem;
+    }
+    .skill-tag {
+        padding: 0.4rem 0.8rem;
+    }
+    .languages {
+        grid-template-columns: 1fr;
+    }
+    .language-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+    .container {
+        width: 100%;
+        margin: 0;
+        bottom: 0;
+    }
+    .cv-header,
+    .cv-content {
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+    .cv-section {
+        page-break-inside: avoid;
+    }
+    .skill-tag {
+        break-inside: avoid;
+    }
+}
